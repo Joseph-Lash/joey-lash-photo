@@ -179,6 +179,12 @@ h1, h2, h3 {
   animation: pulse 2.5s infinite;
 }
 
+@media (max-width: 768px) {
+  .hero {
+    background-attachment: scroll;
+  }
+}
+
 @keyframes pulse {
   0%,100% { opacity: 0.4; transform: translateY(0); }
   50% { opacity: 1; transform: translateY(5px); }
